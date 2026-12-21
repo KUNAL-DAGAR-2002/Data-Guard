@@ -1,0 +1,30 @@
+[
+  {
+    "order_id": 101,
+    "outlet": "Delhi",
+    "amount": 500,
+    "quantity": 2,
+    "date": "2099-01-01"
+  },
+  {
+    "order_id": 102,
+    "outlet": "Delhi",
+    "amount": 500,
+    "quantity": 2,
+    "date": "not-a-date"
+  },
+  {
+    "order_id": 103,
+    "outlet": "Delhi",
+    "amount": 500,
+    "quantity": 2,
+    "date": "2026-02-30"
+  },
+  {
+    "order_id": 104,
+    "outlet": "Delhi",
+    "amount": 500,
+    "quantity": 2,
+    "date": "2026-12-18"
+  }
+]

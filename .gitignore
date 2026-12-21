@@ -1,0 +1,5 @@
+.github/
+.venv/
+dataguard v.13/
+dataguard v1.3.zip
+__pycache__/

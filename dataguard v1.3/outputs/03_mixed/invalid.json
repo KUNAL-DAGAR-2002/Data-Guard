@@ -1,0 +1,1 @@
+[{"order_id": 102, "outlet": "Delhi", "amount": -200, "quantity": 2, "date": "2026-12-18", "haveError": "AMOUNT ERROR"}, {"order_id": 103, "outlet": "", "amount": 500, "quantity": 2, "date": "2026-12-18", "haveError": "OUTLET ERROR"}]

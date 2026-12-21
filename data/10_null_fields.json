@@ -1,0 +1,37 @@
+[
+  {
+    "order_id": null,
+    "outlet": "Delhi",
+    "amount": 500,
+    "quantity": 2,
+    "date": "2026-12-18"
+  },
+  {
+    "order_id": 102,
+    "outlet": null,
+    "amount": 500,
+    "quantity": 2,
+    "date": "2026-12-18"
+  },
+  {
+    "order_id": 103,
+    "outlet": "Delhi",
+    "amount": null,
+    "quantity": 2,
+    "date": "2026-12-18"
+  },
+  {
+    "order_id": 104,
+    "outlet": "Delhi",
+    "amount": 500,
+    "quantity": null,
+    "date": "2026-12-18"
+  },
+  {
+    "order_id": 105,
+    "outlet": "Delhi",
+    "amount": 500,
+    "quantity": 2,
+    "date": null
+  }
+]
